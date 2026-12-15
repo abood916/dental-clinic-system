@@ -25,6 +25,8 @@ export default function DashboardCards() {
           fetch("https://dental-clinic-system-2.onrender.com/api/hr/employees", { headers }).catch(() => null),
         ]);
 
+        
+
         const appData = appRes ? await appRes.json() : {};
         const invData = invRes ? await invRes.json() : {};
         const payData = payRes ? await payRes.json() : {};
@@ -40,7 +42,7 @@ export default function DashboardCards() {
 
         setStats({
           appointmentsCount: appData.count || appData.appointments?.length || 0,
-          newPatientsCount: 8, 
+          newPatientsCount: 0, 
           dailyRevenue: totalRevenue,
           pendingInvoices: pendingCount || invoicesList.length,
         });

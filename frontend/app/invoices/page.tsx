@@ -180,7 +180,7 @@ export default function InvoicesPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-gray-600 mb-1">Email</label>
+              <label className="block text-xs font-medium text-gray-600 mb-1">Patient</label>
               <input
                 type="text"
                 placeholder="e.g. INV-1001"

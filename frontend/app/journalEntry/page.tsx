@@ -187,7 +187,7 @@ export default function JournalEntriesPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-gray-600 mb-1">Email</label>
+              <label className="block text-xs font-medium text-gray-600 mb-1">Credit Account</label>
               <select
                 value={creditAccount}
                 onChange={(e) => setCreditAccount(e.target.value)}
@@ -204,7 +204,7 @@ export default function JournalEntriesPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-gray-600 mb-1">Email</label>
+              <label className="block text-xs font-medium text-gray-600 mb-1">Amount</label>
               <input
                 type="number"
                 step="0.01"

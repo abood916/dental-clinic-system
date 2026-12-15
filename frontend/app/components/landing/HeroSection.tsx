@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export default function HeroSection() {
   return (
-    <section className="w-full px-4 sm:px-8 lg:px-16 py-12 lg:py-20 flex flex-col lg:flex-row items-center justify-between gap-12 max-w-7xl mx-auto">
+    <section className="w-full px-4 sm:px-8 lg:px-16 py-12 lg:py-20 flex flex-col lg:flex-row items-center justify-between gap-12 max-w-7xl">
       
       {/* Left Content */}
       <div className="flex-1 text-center lg:text-left">
